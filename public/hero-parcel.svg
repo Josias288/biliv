@@ -1,0 +1,38 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="56" fill="#FBFBFD"/>
+  <g filter="url(#a)">
+    <ellipse cx="600" cy="408" rx="290" ry="210" fill="url(#b)"/>
+  </g>
+  <g filter="url(#c)">
+    <rect x="404" y="206" width="392" height="360" rx="42" fill="white"/>
+    <rect x="404.8" y="206.8" width="390.4" height="358.4" rx="41.2" stroke="#E5E7EB" stroke-width="1.6"/>
+  </g>
+  <rect x="470" y="286" width="260" height="200" rx="26" fill="#006837"/>
+  <rect x="518" y="318" width="164" height="34" rx="17" fill="#0A7D46"/>
+  <rect x="536" y="370" width="128" height="90" rx="16" fill="#0D8A4D"/>
+  <path d="M568 414L595 438L638 392" stroke="white" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="742" cy="274" r="20" fill="#F15A24"/>
+  <circle cx="768" cy="510" r="10" fill="#F15A24" fill-opacity="0.45"/>
+  <circle cx="444" cy="254" r="8" fill="#006837" fill-opacity="0.35"/>
+  <defs>
+    <filter id="a" x="170" y="58" width="860" height="700" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="70" result="effect1_foregroundBlur_0_1"/>
+    </filter>
+    <filter id="c" x="344" y="158" width="512" height="480" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="30"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0588235 0 0 0 0 0.0901961 0 0 0 0 0.160784 0 0 0 0.12 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+    <linearGradient id="b" x1="600" y1="198" x2="600" y2="618" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#006837" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#006837" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
